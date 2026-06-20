@@ -1,0 +1,63 @@
+20/06/26 00:58:15 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): raw.githubusercontent.com:443
+20/06/26 00:58:16 - DEBUG - urllib3.connectionpool - [_make_request]: https://raw.githubusercontent.com:443 "GET /rdavydov/Twitch-Channel-Points-Miner-v2/master/TwitchChannelPointsMiner/__init__.py HTTP/1.1" 200 125
+20/06/26 00:58:16 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: Twitch Channel Points Miner v2-2.0.5 (fork by rdavydov)
+20/06/26 00:58:16 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2
+20/06/26 00:58:16 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Start session: 'a5dfdfc3-09db-4e95-9b38-da49598b8b31'
+20/06/26 00:58:16 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: You'll have to login to Twitch!
+20/06/26 00:58:16 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Trying the TV login method..
+20/06/26 00:58:16 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): id.twitch.tv:443
+20/06/26 00:58:16 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): render-b1yk.onrender.com:443
+20/06/26 00:58:17 - DEBUG - urllib3.connectionpool - [_make_request]: https://render-b1yk.onrender.com:443 "POST /api/update HTTP/1.1" 200 None
+20/06/26 00:58:17 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/device HTTP/1.1" 200 164
+20/06/26 00:58:17 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Open https://www.twitch.tv/activate
+20/06/26 00:58:17 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: and enter this code: TBBVQJRS
+20/06/26 00:58:17 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Hurry up! It will expire in 30 minutes!
+20/06/26 00:58:23 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:28 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:33 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:38 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:43 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:48 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:53 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:58:59 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:59:04 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:59:09 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 00:59:14 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 200 248
+20/06/26 00:59:14 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): gql.twitch.tv:443
+20/06/26 00:59:15 - DEBUG - urllib3.connectionpool - [_make_request]: https://gql.twitch.tv:443 "POST /gql HTTP/1.1" 200 137
+20/06/26 01:00:30 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): raw.githubusercontent.com:443
+20/06/26 01:00:31 - DEBUG - urllib3.connectionpool - [_make_request]: https://raw.githubusercontent.com:443 "GET /rdavydov/Twitch-Channel-Points-Miner-v2/master/TwitchChannelPointsMiner/__init__.py HTTP/1.1" 200 125
+20/06/26 01:00:31 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: Twitch Channel Points Miner v2-2.0.5 (fork by rdavydov)
+20/06/26 01:00:31 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2
+20/06/26 01:00:31 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Start session: 'b67e7aa4-57cc-4a60-a32f-ddb7e6d99cdd'
+20/06/26 01:00:31 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: You'll have to login to Twitch!
+20/06/26 01:00:31 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Trying the TV login method..
+20/06/26 01:00:31 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): id.twitch.tv:443
+20/06/26 01:00:31 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): render-b1yk.onrender.com:443
+20/06/26 01:00:31 - DEBUG - urllib3.connectionpool - [_make_request]: https://render-b1yk.onrender.com:443 "POST /api/update HTTP/1.1" 200 None
+20/06/26 01:00:32 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/device HTTP/1.1" 200 164
+20/06/26 01:00:32 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Open https://www.twitch.tv/activate
+20/06/26 01:00:32 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: and enter this code: TYYBWQNK
+20/06/26 01:00:32 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Hurry up! It will expire in 30 minutes!
+20/06/26 01:00:37 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 01:00:55 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): raw.githubusercontent.com:443
+20/06/26 01:00:55 - DEBUG - urllib3.connectionpool - [_make_request]: https://raw.githubusercontent.com:443 "GET /rdavydov/Twitch-Channel-Points-Miner-v2/master/TwitchChannelPointsMiner/__init__.py HTTP/1.1" 200 125
+20/06/26 01:00:55 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: Twitch Channel Points Miner v2-2.0.5 (fork by rdavydov)
+20/06/26 01:00:55 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [__init__]: https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2
+20/06/26 01:00:55 - INFO - TwitchChannelPointsMiner.TwitchChannelPointsMiner - [run]: Start session: '9b16a349-dbcc-49ec-8dc5-91e99d2a77c0'
+20/06/26 01:00:55 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: You'll have to login to Twitch!
+20/06/26 01:00:55 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Trying the TV login method..
+20/06/26 01:00:55 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): id.twitch.tv:443
+20/06/26 01:00:55 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): render-b1yk.onrender.com:443
+20/06/26 01:00:56 - DEBUG - urllib3.connectionpool - [_make_request]: https://render-b1yk.onrender.com:443 "POST /api/update HTTP/1.1" 200 None
+20/06/26 01:00:56 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/device HTTP/1.1" 200 164
+20/06/26 01:00:56 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Open https://www.twitch.tv/activate
+20/06/26 01:00:56 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: and enter this code: PGJPBNTC
+20/06/26 01:00:56 - INFO - TwitchChannelPointsMiner.classes.TwitchLogin - [login_flow]: Hurry up! It will expire in 30 minutes!
+20/06/26 01:01:01 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 01:01:06 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 01:01:11 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 01:01:17 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 400 49
+20/06/26 01:01:22 - DEBUG - urllib3.connectionpool - [_make_request]: https://id.twitch.tv:443 "POST /oauth2/token HTTP/1.1" 200 248
+20/06/26 01:01:22 - DEBUG - urllib3.connectionpool - [_new_conn]: Starting new HTTPS connection (1): gql.twitch.tv:443
+20/06/26 01:01:23 - DEBUG - urllib3.connectionpool - [_make_request]: https://gql.twitch.tv:443 "POST /gql HTTP/1.1" 200 137
